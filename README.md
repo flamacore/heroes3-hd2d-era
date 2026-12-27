@@ -51,6 +51,21 @@ the place you got it from, and at your own risk.
 | **Middle mouse button** | turns the view in battles; twice puts it back |
 | **F11** | screenshot, into the `Screenshots` folder |
 
+## Recent changes
+
+The biggest ones since the first release:
+
+- The smoke over unexplored land runs much faster, above all on older graphics cards, and stays puffy however long you play.
+- It is a mod now: one click in the Mod Browser, everything in one folder.
+- DLSS and AMD FSR come with one click in the settings.
+- Battlefields of other mods, such as More Battlefields, are shown around the fight.
+- Towns that a mod has redrawn stay as their authors made them.
+- Hold **Alt** to see the names over all objects in 3D (with Game Enhancement Mod).
+- The map no longer picks the tile next to the one you point at.
+- The windows of WoG are complete again in battles.
+- New options: a starry sky over the unexplored, clearer text, smoother creatures in battles.
+- No more crashes at the end of battles and with Knightmare Kingdoms.
+
 ## Good to know
 
 - **It needs** 64-bit Windows, a graphics card with OpenGL 4.6, and HD Mod, which comes with ERA. Ray tracing needs a card that supports it. If it runs
