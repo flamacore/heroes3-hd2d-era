@@ -24,7 +24,7 @@ _Horn of the Abyss_: [flamacore/heroes3-hd2d](https://github.com/flamacore/heroe
 Нажмите в игре **Ctrl+O**, а затем кнопку вверху: **Get NVIDIA DLSS** (видеокарты RTX) или **Get AMD FSR** (другие видеокарты). Мод один раз скачает файлы с
 собственной страницы NVIDIA или AMD на GitHub и сразу их включит. Эти файлы принадлежат NVIDIA и AMD, поэтому в сам мод они не входят.
 
-Они хранятся в `Runtime\Heroes3D` в папке игры, а настройки в файле `h3hd.ini` в папке игры, так что обновление мода их не удаляет. Чтобы сделать это вручную,
+Они хранятся в `Runtime\Heroes3D` в папке игры, там же и настройки (`h3hd.ini`), так что обновление мода их не удаляет. Чтобы сделать это вручную,
 положите в `Runtime\Heroes3D`:
 
 - **Видеокарты NVIDIA RTX:** `nvngx_dlss.dll` из [репозитория NVIDIA DLSS](https://github.com/NVIDIA/DLSS) (`lib/Windows_x86_64/rel`)
@@ -61,8 +61,8 @@ NVIDIA не предлагает файл DLSS 5, `nvngx_dlssnr.dll`, для с�
 - **Чтобы удалить мод,** удалите его в браузере модов и удалите папку `Runtime\Heroes3D`. Если вы выбирали для него в HD Mod режим *32-bit DirectDraw*,
   выберите в `HD_Launcher.exe` другой графический режим.
 
-**Ошибки и вылеты:** создайте [issue](https://github.com/flamacore/heroes3-hd2d/issues), укажите видеокарту, приложите снимок экрана и файлы `h3hd.log`,
-`h3rt.log` и `h3hd.ini` из папки игры. В журналах есть путь к папке игры, в нём может быть имя пользователя Windows.
+**Ошибки и вылеты:** создайте [issue](https://github.com/flamacore/heroes3-hd2d/issues), укажите видеокарту, приложите снимок экрана, файл `Debug\Era\log.txt`
+из папки игры, а также `h3rt.log` и `h3hd.ini` из `Runtime\Heroes3D`. В журналах есть путь к папке игры, в нём может быть имя пользователя Windows.
 
 ## Спасибо
 

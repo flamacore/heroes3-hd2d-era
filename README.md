@@ -24,7 +24,7 @@ _Horn of the Abyss_ are at [flamacore/heroes3-hd2d](https://github.com/flamacore
 Press **Ctrl+O** in the game and click the button at the top: **Get NVIDIA DLSS** (RTX cards) or **Get AMD FSR** (other cards). It downloads the files once
 from NVIDIA's or AMD's own GitHub page and switches them on right away. They belong to NVIDIA and AMD, so they can't be included in the mod.
 
-They are kept in `Runtime\Heroes3D` in the game folder, and your settings are in `h3hd.ini` in the game folder, so an update of the mod removes neither. To do it by
+They are kept in `Runtime\Heroes3D` in the game folder, together with your settings (`h3hd.ini`), so an update of the mod removes neither. To do it by
 hand, put these into `Runtime\Heroes3D`:
 
 - **NVIDIA RTX cards:** `nvngx_dlss.dll` from [NVIDIA's DLSS repository](https://github.com/NVIDIA/DLSS) (`lib/Windows_x86_64/rel`)
@@ -60,8 +60,8 @@ the place you got it from, and at your own risk.
 - **To remove it,** uninstall the mod and delete `Runtime\Heroes3D`. If you had set HD Mod to *32-bit DirectDraw* for it, choose another graphics mode in
   `HD_Launcher.exe`.
 
-**Bugs and crashes:** please open an [issue](https://github.com/flamacore/heroes3-hd2d/issues) with your graphics card, a screenshot, and `h3hd.log`,
-`h3rt.log` and `h3hd.ini` from the game folder. The logs contain the path of your game folder, which can include your Windows user name.
+**Bugs and crashes:** please open an [issue](https://github.com/flamacore/heroes3-hd2d/issues) with your graphics card, a screenshot, `Debug\Era\log.txt`
+from the game folder, and `h3rt.log` and `h3hd.ini` from `Runtime\Heroes3D` there. The logs contain the path of your game folder, which can include your Windows user name.
 
 ## Thank you
 
