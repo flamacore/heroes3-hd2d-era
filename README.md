@@ -13,11 +13,11 @@ _Horn of the Abyss_ are at [flamacore/heroes3-hd2d](https://github.com/flamacore
 
 1. In the Heroes Launcher, open **ERA > Mod Browser** and install **Heroes3D**. By hand: download this repository as a zip and unpack it as
    `Mods\Heroes3D` in your ERA folder, so that `mod.json` is right inside `Heroes3D`.
-2. Switch the mod on in the **Mod Manager**.
-3. Start `HD_Launcher.exe` in your ERA folder, choose **32-bit DirectDraw** as the graphics mode and start the game. You only do this once.
+2. Switch the mod on in the **Mod Manager** and start the game. HD Mod can stay in any graphics mode.
 
-The game looks the same as before? Then HD Mod is in another graphics mode: see step 3. The same setting in `_HD3_Data\Settings\era.ini` is
-`<Graphics.v2.Mode> = 4`.
+**The game doesn't start at all?** Look in the Mod Manager first: after a new installation the mod can be switched off. If HD Mod was set to
+*32-bit DirectDraw* for an earlier version of this mod, the game may not start without it. Switch the mod on, or choose another graphics mode in
+`HD_Launcher.exe`.
 
 ### Optional: DLSS and FSR
 
@@ -47,9 +47,10 @@ hand, put these into `Runtime\Heroes3D`:
 
 - **It needs** 64-bit Windows, a graphics card with OpenGL 4.6, and HD Mod, which comes with ERA. Ray tracing needs a card that supports it. If it runs
   slowly, turn off *Ray tracing* first, then lower *3D resolution*.
-- **Tested with** the ERA package 2.306, WoG and Knightmare Kingdoms. There are many mods for ERA and only a few of them were tried.
+- **Tested with** the ERA package 2.306, WoG, Knightmare Kingdoms, More Battlefields and Vivid Dwelling Battlefields. There are many mods for ERA and only a few of them were tried.
 - **Online play is untested.** Please leave it out of ranked and tournament games.
-- **To remove it,** uninstall the mod, choose your old graphics mode in `HD_Launcher.exe` and delete `Runtime\Heroes3D`.
+- **To remove it,** uninstall the mod and delete `Runtime\Heroes3D`. If you had set HD Mod to *32-bit DirectDraw* for it, choose another graphics mode in
+  `HD_Launcher.exe`.
 
 **Bugs and crashes:** please open an [issue](https://github.com/flamacore/heroes3-hd2d/issues) with your graphics card, a screenshot, and `h3hd.log`,
 `h3rt.log` and `h3hd.ini` from the game folder. The logs contain the path of your game folder, which can include your Windows user name.

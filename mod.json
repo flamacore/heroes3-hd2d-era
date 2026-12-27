@@ -9,8 +9,8 @@
 			"ru_RU": "README_ru.md"
 		},
 		"short": {
-			"en_US": "The adventure map, the battles and the towns as living 3D scenes, with sunlight, shadows, moving water and ray tracing. Needs HD Mod set to 32-bit DirectDraw.",
-			"ru_RU": "Карта приключений, битвы и города как живые 3D-сцены: солнечный свет, тени, движущаяся вода и трассировка лучей. В HD Mod нужен режим 32-bit DirectDraw."
+			"en_US": "The adventure map, the battles and the towns as living 3D scenes, with sunlight, shadows, moving water and ray tracing.",
+			"ru_RU": "Карта приключений, битвы и города как живые 3D-сцены: солнечный свет, тени, движущаяся вода и трассировка лучей."
 		}
 	},
 	"author": "flamacore",
@@ -19,7 +19,7 @@
 		"file": "hd2d.ico",
 		"index": 0
 	},
-	"mod_version": "0.1.13",
+	"mod_version": "0.1.14",
 	"priority": 0,
 	"compatibility": {
 		"class": "default",
