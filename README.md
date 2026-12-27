@@ -1,0 +1,61 @@
+# Heroes III HD-2D for ERA
+
+The adventure map, the battles and the towns of _Wake of Gods_ as living 3D scenes, with sunlight, real shadows, moving water, rolling fog of war,
+volcanoes that smoke, sieges with real castles, ray tracing and DLSS. Every creature, hero, town and map object is still the picture its artists painted.
+It only changes the picture: rules, maps and saves stay as they are.
+
+This repository holds the finished mod for the **ERA Mod Browser**. The source code, the full list of features and the version for _Complete_ and
+_Horn of the Abyss_ are at [flamacore/heroes3-hd2d](https://github.com/flamacore/heroes3-hd2d).
+
+## Install
+
+**Used our installer in this game before?** Run it once more and click *Remove* first. Otherwise the copy in the game folder is the one that runs.
+
+1. In the Heroes Launcher, open **ERA > Mod Browser** and install **Heroes III HD-2D**. By hand: download this repository as a zip and unpack it as
+   `Mods\Heroes3D` in your ERA folder, so that `mod.json` is right inside `Heroes3D`.
+2. Switch the mod on in the **Mod Manager**.
+3. Start `HD_Launcher.exe` in your ERA folder, choose **32-bit DirectDraw** as the graphics mode and start the game. You only do this once.
+
+The game looks the same as before? Then HD Mod is in another graphics mode: see step 3. The same setting in `_HD3_Data\Settings\era.ini` is
+`<Graphics.v2.Mode> = 4`.
+
+### Optional: DLSS and FSR
+
+These files belong to NVIDIA and AMD and aren't included. Put them in **this mod's folder**, next to `h3rt.exe`:
+
+- **NVIDIA RTX cards:** `nvngx_dlss.dll` from [NVIDIA's DLSS repository](https://github.com/NVIDIA/DLSS) (`lib/Windows_x86_64/rel`)
+- **Other cards:** `amd_fidelityfx_loader_dx12.dll` and `amd_fidelityfx_upscaler_dx12.dll` from the
+  [AMD FSR SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (`Kits/FidelityFX/signedbin`, version 2.4)
+
+An update in the Mod Browser replaces the whole mod folder, so keep a copy of them and put them back afterwards. Your settings are safe: they are in
+`h3hd.ini` in the game folder.
+
+## In the game
+
+| Key | |
+|---|---|
+| **Ctrl+O** | all settings |
+| **Ctrl+Shift+O** | HD off and on, to compare |
+| **Ctrl+Shift+F** | fog of war: smoke, stars or black |
+| **F4** | full screen and back |
+| **Mouse wheel** | zoom, on the map and in battles |
+| **Middle mouse button** | turns the view in battles; twice puts it back |
+| **F11** | screenshot, into the `Screenshots` folder |
+
+## Good to know
+
+- **It needs** 64-bit Windows, a graphics card with OpenGL 4.6, and HD Mod, which comes with ERA. Ray tracing needs a card that supports it. If it runs
+  slowly, turn off *Ray tracing* first, then lower *3D resolution*.
+- **Tested with** the ERA package 2.306, WoG and Knightmare Kingdoms. There are many mods for ERA and only a few of them were tried.
+- **Online play is untested.** Please leave it out of ranked and tournament games.
+- **To remove it,** uninstall the mod and choose your old graphics mode in `HD_Launcher.exe`.
+
+**Bugs and crashes:** please open an [issue](https://github.com/flamacore/heroes3-hd2d/issues) with your graphics card, a screenshot, and `h3hd.log`,
+`h3rt.log` and `h3hd.ini` from the game folder. The logs contain the path of your game folder, which can include your Windows user name.
+
+## Thank you
+
+To the WoG Team for _In the Wake of Gods_, to Berserker and the [ERA Project](https://github.com/ERA-Projects/era-project-eng), to daemon_n for the help
+in making this a mod, and to Alexander Barinov (baratorch) for [HD Mod](https://sites.google.com/site/heroes3hd/eng).
+
+This is an independent fan project. It is not made or endorsed by any of them, and none of their files are in it. The licences are in [LICENSE](LICENSE).

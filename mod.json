@@ -1,0 +1,32 @@
+{
+	"caption": {
+		"en_US": "Heroes III HD-2D",
+		"ru_RU": "Heroes III HD-2D"
+	},
+	"description": {
+		"full": {
+			"en_US": "README.md",
+			"ru_RU": "README_ru.md"
+		},
+		"short": {
+			"en_US": "The adventure map, the battles and the towns as living 3D scenes, with sunlight, shadows, moving water and ray tracing. Needs HD Mod set to 32-bit DirectDraw.",
+			"ru_RU": "Карта приключений, битвы и города как живые 3D-сцены: солнечный свет, тени, движущаяся вода и трассировка лучей. В HD Mod нужен режим 32-bit DirectDraw."
+		}
+	},
+	"author": "flamacore",
+	"homepage": "https://github.com/flamacore/heroes3-hd2d",
+	"icon": {
+		"file": "hd2d.ico",
+		"index": 0
+	},
+	"mod_version": "0.1.12",
+	"priority": 0,
+	"compatibility": {
+		"class": "default",
+		"entries": {}
+	},
+	"platform": "era",
+	"info_version": "1.0",
+	"plugins": {},
+	"category": "graphics"
+}
