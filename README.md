@@ -31,6 +31,14 @@ hand, put these into `Runtime\Heroes3D`:
 - **Other cards:** `amd_fidelityfx_loader_dx12.dll` and `amd_fidelityfx_upscaler_dx12.dll` from the
   [AMD FSR SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (`Kits/FidelityFX/signedbin`, version 2.4)
 
+### Optional: DLSS 5 (unofficial)
+
+NVIDIA offers no download of its DLSS 5 file, `nvngx_dlssnr.dll`, so the mod can't include it or get it for you. If you have a copy, press **Ctrl+O** during a game and
+click **Add DLSS 5 file...** under *Picture*: pick the file, read the short notice and say yes. The mod copies it into `Runtime\Heroes3D` and switches DLSS 5 on.
+
+The notice also says whether NVIDIA's signature on your copy is intact. Copies made for cards older than the RTX 50 series are changed files: only use one if you trust
+the place you got it from, and at your own risk.
+
 ## In the game
 
 | Key | |

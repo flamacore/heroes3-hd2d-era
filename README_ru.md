@@ -31,6 +31,15 @@ _Horn of the Abyss_: [flamacore/heroes3-hd2d](https://github.com/flamacore/heroe
 - **Другие видеокарты:** `amd_fidelityfx_loader_dx12.dll` и `amd_fidelityfx_upscaler_dx12.dll` из
   [AMD FSR SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (`Kits/FidelityFX/signedbin`, версия 2.4)
 
+### По желанию: DLSS 5 (неофициально)
+
+NVIDIA не предлагает файл DLSS 5, `nvngx_dlssnr.dll`, для скачивания, поэтому мод не может ни включить его в себя, ни скачать. Если у вас есть своя копия, нажмите во время
+игры **Ctrl+O**, затем **Add DLSS 5 file...** на вкладке *Picture*: выберите файл, прочитайте короткое предупреждение и согласитесь. Мод скопирует его в `Runtime\Heroes3D` и
+включит DLSS 5.
+
+В предупреждении также сказано, цела ли подпись NVIDIA в вашей копии. Копии для видеокарт, вышедших до серии RTX 50, являются изменёнными файлами: используйте такую копию, только
+если доверяете источнику, и на свой страх и риск.
+
 ## В игре
 
 | Клавиша | |
