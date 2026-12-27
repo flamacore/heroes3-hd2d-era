@@ -1,4 +1,4 @@
-# Heroes III HD-2D for ERA
+# Heroes3D for ERA
 
 The adventure map, the battles and the towns of _Wake of Gods_ as living 3D scenes, with sunlight, real shadows, moving water, rolling fog of war,
 volcanoes that smoke, sieges with real castles, ray tracing and DLSS. Every creature, hero, town and map object is still the picture its artists painted.
@@ -11,7 +11,7 @@ _Horn of the Abyss_ are at [flamacore/heroes3-hd2d](https://github.com/flamacore
 
 **Used our installer in this game before?** Run it once more and click *Remove* first. Otherwise the copy in the game folder is the one that runs.
 
-1. In the Heroes Launcher, open **ERA > Mod Browser** and install **Heroes III HD-2D**. By hand: download this repository as a zip and unpack it as
+1. In the Heroes Launcher, open **ERA > Mod Browser** and install **Heroes3D**. By hand: download this repository as a zip and unpack it as
    `Mods\Heroes3D` in your ERA folder, so that `mod.json` is right inside `Heroes3D`.
 2. Switch the mod on in the **Mod Manager**.
 3. Start `HD_Launcher.exe` in your ERA folder, choose **32-bit DirectDraw** as the graphics mode and start the game. You only do this once.
@@ -21,14 +21,15 @@ The game looks the same as before? Then HD Mod is in another graphics mode: see 
 
 ### Optional: DLSS and FSR
 
-These files belong to NVIDIA and AMD and aren't included. Put them in **this mod's folder**, next to `h3rt.exe`:
+Press **Ctrl+O** in the game and click the button at the top: **Get NVIDIA DLSS** (RTX cards) or **Get AMD FSR** (other cards). It downloads the files once
+from NVIDIA's or AMD's own GitHub page and switches them on right away. They belong to NVIDIA and AMD, so they can't be included in the mod.
+
+They are kept in `Runtime\Heroes3D` in the game folder, and your settings are in `h3hd.ini` in the game folder, so an update of the mod removes neither. To do it by
+hand, put these into `Runtime\Heroes3D`:
 
 - **NVIDIA RTX cards:** `nvngx_dlss.dll` from [NVIDIA's DLSS repository](https://github.com/NVIDIA/DLSS) (`lib/Windows_x86_64/rel`)
 - **Other cards:** `amd_fidelityfx_loader_dx12.dll` and `amd_fidelityfx_upscaler_dx12.dll` from the
   [AMD FSR SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) (`Kits/FidelityFX/signedbin`, version 2.4)
-
-An update in the Mod Browser replaces the whole mod folder, so keep a copy of them and put them back afterwards. Your settings are safe: they are in
-`h3hd.ini` in the game folder.
 
 ## In the game
 
@@ -48,7 +49,7 @@ An update in the Mod Browser replaces the whole mod folder, so keep a copy of th
   slowly, turn off *Ray tracing* first, then lower *3D resolution*.
 - **Tested with** the ERA package 2.306, WoG and Knightmare Kingdoms. There are many mods for ERA and only a few of them were tried.
 - **Online play is untested.** Please leave it out of ranked and tournament games.
-- **To remove it,** uninstall the mod and choose your old graphics mode in `HD_Launcher.exe`.
+- **To remove it,** uninstall the mod, choose your old graphics mode in `HD_Launcher.exe` and delete `Runtime\Heroes3D`.
 
 **Bugs and crashes:** please open an [issue](https://github.com/flamacore/heroes3-hd2d/issues) with your graphics card, a screenshot, and `h3hd.log`,
 `h3rt.log` and `h3hd.ini` from the game folder. The logs contain the path of your game folder, which can include your Windows user name.

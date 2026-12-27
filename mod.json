@@ -1,7 +1,7 @@
 {
 	"caption": {
-		"en_US": "Heroes III HD-2D",
-		"ru_RU": "Heroes III HD-2D"
+		"en_US": "Heroes3D",
+		"ru_RU": "Heroes3D"
 	},
 	"description": {
 		"full": {
@@ -19,7 +19,7 @@
 		"file": "hd2d.ico",
 		"index": 0
 	},
-	"mod_version": "0.1.12",
+	"mod_version": "0.1.13",
 	"priority": 0,
 	"compatibility": {
 		"class": "default",
