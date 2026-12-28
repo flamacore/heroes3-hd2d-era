@@ -63,8 +63,9 @@ The biggest ones since the first release:
 - DLSS and AMD FSR come with one click in the settings.
 - Battlefields of other mods, such as More Battlefields, are shown around the fight.
 - Hold **Alt** to see the names over all objects in 3D (with Game Enhancement Mod).
+- The camera no longer jumps when you tilt or zoom it.
 - Clicks land on the tile you point at, and the window of a right click opens at your mouse.
-- New options: a starry sky over the unexplored, smoother creatures in battles, the size of the town screen for 4K.
+- New options: a starry sky over the unexplored, smoother creatures in battles, the scale of the water, the size of the town screen for 4K.
 - No more crashes at the end of battles and with Knightmare Kingdoms.
 
 ## Good to know
