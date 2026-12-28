@@ -55,18 +55,18 @@ the place you got it from, and at your own risk.
 
 The biggest ones since the first release:
 
-- Everything is much sharper on screens where Windows' display scaling is above 100 %, as on most 4K monitors.
-- Shadows fall the same way everywhere on the map and in battles.
-- 3D battles get along with other mods: JS - main module no longer keeps them flat, and panels such as quick spells and the battle queue are shown.
+- Five graphics presets at the top of the settings, from the original look to everything switched on, and a button to undo them.
+- Creatures, heroes, flags and buildings can move more smoothly, with poses worked out between the original ones.
+- For slower cards: an FPS limit, and a 3D resolution that follows your frame rate. In the background the game draws less, and nothing while it is minimized.
+- New looks to choose from: borders and drifting mist for the map, six ways to enlarge the old art (none of them AI), sharp texts in a Windows font, a starry sky over the unexplored.
+- No more dark strips in battles after a creature's panel closes.
+- 3D battles get along with other mods: JS - main module no longer keeps them flat, panels such as quick spells and the battle queue are shown, and so are battlefields of mods such as More Battlefields.
 - Mods that bring their own ground no longer turn the map black.
+- Everything is much sharper on screens where Windows' display scaling is above 100 %, as on most 4K monitors.
+- Shadows fall the same way everywhere, the camera no longer jumps when you tilt or zoom it, and clicks land on the tile you point at.
 - The smoke over unexplored land runs much faster, above all on older graphics cards, and stays puffy however long you play.
-- It is a mod now: one click in the Mod Browser, everything in one folder.
-- DLSS and AMD FSR come with one click in the settings.
-- Battlefields of other mods, such as More Battlefields, are shown around the fight.
 - Hold **Alt** to see the names over all objects in 3D (with Game Enhancement Mod).
-- The camera no longer jumps when you tilt or zoom it, and clicks land on the tile you point at.
-- New options: a starry sky over the unexplored, smoother creatures in battles, the scale of the water, the size of the town screen for 4K.
-- No more crashes at the end of battles and with Knightmare Kingdoms.
+- DLSS and AMD FSR come with one click in the settings.
 
 ## Good to know
 
