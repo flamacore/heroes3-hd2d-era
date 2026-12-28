@@ -55,15 +55,16 @@ the place you got it from, and at your own risk.
 
 The biggest ones since the first release:
 
+- Shadows fall the same way everywhere on the map and in battles.
+- The panels of other mods, such as quick spells and the battle queue, show in 3D battles.
+- Mods that bring their own ground no longer turn the map black.
 - The smoke over unexplored land runs much faster, above all on older graphics cards, and stays puffy however long you play.
 - It is a mod now: one click in the Mod Browser, everything in one folder.
 - DLSS and AMD FSR come with one click in the settings.
 - Battlefields of other mods, such as More Battlefields, are shown around the fight.
-- Towns that a mod has redrawn stay as their authors made them.
 - Hold **Alt** to see the names over all objects in 3D (with Game Enhancement Mod).
-- The map no longer picks the tile next to the one you point at.
-- The windows of WoG are complete again in battles.
-- New options: a starry sky over the unexplored, clearer text, smoother creatures in battles.
+- Clicks land on the tile you point at, and the window of a right click opens at your mouse.
+- New options: a starry sky over the unexplored, smoother creatures in battles, the size of the town screen for 4K.
 - No more crashes at the end of battles and with Knightmare Kingdoms.
 
 ## Good to know
