@@ -57,7 +57,7 @@ The biggest ones since the first release:
 
 - Everything is much sharper on screens where Windows' display scaling is above 100 %, as on most 4K monitors.
 - Shadows fall the same way everywhere on the map and in battles.
-- The panels of other mods, such as quick spells and the battle queue, show in 3D battles.
+- 3D battles get along with other mods: JS - main module no longer keeps them flat, and panels such as quick spells and the battle queue are shown.
 - Mods that bring their own ground no longer turn the map black.
 - The smoke over unexplored land runs much faster, above all on older graphics cards, and stays puffy however long you play.
 - It is a mod now: one click in the Mod Browser, everything in one folder.
