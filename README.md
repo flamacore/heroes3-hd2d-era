@@ -55,9 +55,11 @@ the place you got it from, and at your own risk.
 
 The biggest ones since the first release:
 
+- The ground is 3D: bumps and hollows that catch the light, throw shadows and shift as the camera moves, on the map and on battlefields, each with its own settings.
+- The underground gets nearly the same light as the map above, and a slider makes it as dark as you like.
 - Five graphics presets at the top of the settings, from the original look to everything switched on, and a button to undo them.
 - Creatures, heroes, flags and buildings can move more smoothly, with poses worked out between the original ones.
-- For slower cards: an FPS limit, and a 3D resolution that follows your frame rate. In the background the game draws less, and nothing while it is minimized.
+- DLSS and AMD FSR come with one click in the settings. For slower cards there is also an FPS limit, and a 3D resolution that follows your frame rate. In the background the game draws less, and nothing while it is minimized.
 - New looks to choose from: borders and drifting mist for the map, six ways to enlarge the old art (none of them AI), sharp texts in a Windows font, a starry sky over the unexplored.
 - Rivers flow into the sea in one piece, and narrow streams have water in them.
 - No more dark strips in battles after a creature's panel closes.
@@ -67,7 +69,6 @@ The biggest ones since the first release:
 - Shadows fall the same way everywhere, the camera no longer jumps when you tilt or zoom it, and clicks and Dimension Door land on the tile you point at. In battles the mouse picks the hex under it, as in the original game.
 - The smoke over unexplored land runs much faster, above all on older graphics cards, and stays puffy however long you play.
 - Hold **Alt** to see the names over all objects in 3D (with Game Enhancement Mod).
-- DLSS and AMD FSR come with one click in the settings.
 
 ## Good to know
 
