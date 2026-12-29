@@ -61,7 +61,7 @@ The biggest ones since the first release:
 - New looks to choose from: borders and drifting mist for the map, six ways to enlarge the old art (none of them AI), sharp texts in a Windows font, a starry sky over the unexplored.
 - No more dark strips in battles after a creature's panel closes.
 - 3D battles get along with other mods: JS - main module no longer keeps them flat, panels such as quick spells and the battle queue are shown, and so are battlefields of mods such as More Battlefields.
-- Mods that bring their own ground no longer turn the map black.
+- With many mods installed, the hero, the towns and everything else on the map no longer turn into black boxes. Mods that bring their own ground no longer turn it black either.
 - Everything is much sharper on screens where Windows' display scaling is above 100 %, as on most 4K monitors.
 - Shadows fall the same way everywhere, the camera no longer jumps when you tilt or zoom it, and clicks land on the tile you point at.
 - The smoke over unexplored land runs much faster, above all on older graphics cards, and stays puffy however long you play.
