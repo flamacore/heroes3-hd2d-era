@@ -62,7 +62,7 @@ The biggest ones since the first release:
 - DLSS and AMD FSR come with one click in the settings. For slower cards there is also an FPS limit, and a 3D resolution that follows your frame rate. In the background the game draws less, and nothing while it is minimized.
 - New looks to choose from: borders and drifting mist for the map, six ways to enlarge the old art (none of them AI), sharp texts in a Windows font, a starry sky over the unexplored.
 - Rivers run along their beds down to the sea, narrow streams have water in them, and dunes no longer cover roads.
-- No more dark strips in battles after a creature's panel closes.
+- No more dark strips in battles after a creature's panel closes, and towns without a fort are fought for on an open field.
 - 3D battles get along with other mods: JS - main module no longer keeps them flat, panels such as quick spells and the battle queue are shown, and so are battlefields of mods such as More Battlefields.
 - With many mods installed, the hero, the towns and everything else on the map no longer turn into black boxes. Mods that bring their own ground no longer turn it black either.
 - Everything is much sharper on screens where Windows' display scaling is above 100 %, as on most 4K monitors.
