@@ -66,6 +66,7 @@ The biggest ones since the first release:
 - 3D battles get along with other mods: JS - main module no longer keeps them flat, panels such as quick spells and the battle queue are shown, and so are battlefields of mods such as More Battlefields.
 - With many mods installed, the hero, the towns and everything else on the map no longer turn into black boxes. Mods that bring their own ground no longer turn it black either.
 - Everything is much sharper on screens where Windows' display scaling is above 100 %, as on most 4K monitors.
+- The camera is freer: your hero stays in the middle of the screen, even in the corner of the map, and you can look well past the map's edges.
 - Shadows fall the same way everywhere, the camera no longer jumps when you tilt or zoom it, and clicks and Dimension Door land on the tile you point at. In battles the mouse picks the hex under it, as in the original game.
 - The smoke over unexplored land runs much faster, above all on older graphics cards, and stays puffy however long you play.
 - Hold **Alt** to see the names over all objects in 3D (with Game Enhancement Mod).
