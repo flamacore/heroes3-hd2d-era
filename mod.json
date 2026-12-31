@@ -19,7 +19,7 @@
 		"file": "hd2d.ico",
 		"index": 0
 	},
-	"mod_version": "0.1.36",
+	"mod_version": "0.1.37",
 	"priority": 0,
 	"compatibility": {
 		"class": "default",
