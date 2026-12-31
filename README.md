@@ -39,6 +39,9 @@ click **Add DLSS 5 file...** under *Picture*: pick the file, read the short noti
 The notice also says whether NVIDIA's signature on your copy is intact. Copies made for cards older than the RTX 50 series are changed files: only use one if you trust
 the place you got it from, and at your own risk.
 
+> [!IMPORTANT]
+> **AI Disclosure:** No generative AI model was used in any process. I actually have rejected a few pull requests that have added AI upscaling. Shaders & tech art work is my own (which is the whole thing here). I have 15+ years of experience in the industry and counting. It's a little bit disheartening to see my own work labelled AI. I of course use Claude to help me code & especially handle boilerplate code like deep engine hooks or just copying my shaders that have existed long before AI has to the project. I also use it for Matrix math for the camera for example but what it needs definitely comes from me. Nothing is designed by AI. Everything is solely my design, my intention and my art direction. Like it or not, that's another discussion but know that every bit there is intention. Not AI dark magic.
+
 ## In the game
 
 | Key | |
