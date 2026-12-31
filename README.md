@@ -57,6 +57,7 @@ The biggest ones since the first release:
 
 - The ground is 3D: bumps and hollows that catch the light, throw shadows and shift as the camera moves, on the map and on battlefields, each with its own settings.
 - The underground gets nearly the same light as the map above, and a slider makes it as dark as you like: then lamps, fires and your hero's torch light the way. The solid rock between the caves is real rock now instead of plain black.
+- Save your settings under a name and share them with other players, as a file or as a code to paste into a chat (**Ctrl+O**, *Save and share*).
 - Five graphics presets at the top of the settings, from the original look to everything switched on, and a button to undo them.
 - Creatures, heroes, flags and buildings can move more smoothly, with poses worked out between the original ones.
 - DLSS and AMD FSR come with one click in the settings. For slower cards there is also an FPS limit, and a 3D resolution that follows your frame rate. In the background the game draws less, and nothing while it is minimized.
